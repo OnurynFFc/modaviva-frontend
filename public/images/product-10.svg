@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750" role="img" aria-label="Cinto de Couro Legítimo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0eae1"/>
+      <stop offset="100%" stop-color="#ded1b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <circle cx="465" cy="150" r="60" fill="#ffffff" opacity="0.25"/>
+  <circle cx="150" cy="580" r="65" fill="#ffffff" opacity="0.18"/>
+  <rect x="200" y="405" width="200" height="16" rx="8" fill="#7a5230"/>
+  <rect x="282" y="393" width="36" height="40" rx="5" fill="#c9a24a"/>
+  <rect x="298" y="398" width="4" height="30" rx="2" fill="#7a5230"/>
+  <text x="300" y="690" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#7d6a52" text-anchor="middle">Cinto de Couro Legítimo</text>
+</svg>

@@ -1,0 +1,17 @@
+# Dependências
+node_modules
+
+# Build
+dist
+dist-ssr
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Diversos
+.DS_Store
+*.local
+coverage
+npm-debug.log*

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750" role="img" aria-label="Camiseta Oversized Vibe">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7ebef"/>
+      <stop offset="100%" stop-color="#e6cdd7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <circle cx="120" cy="140" r="70" fill="#ffffff" opacity="0.3"/>
+  <circle cx="480" cy="580" r="60" fill="#ffffff" opacity="0.2"/>
+  <path d="M235 245 h130 l75 48 -38 84 h-27 v225 h-150 v-225 h-27 l-38 -84 z" fill="#b0768a"/>
+  <text x="300" y="690" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#8a5f6d" text-anchor="middle">Camiseta Oversized Vibe</text>
+</svg>

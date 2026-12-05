@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750" role="img" aria-label="Vestido Midi Aurora">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5e7dc"/>
+      <stop offset="100%" stop-color="#e2c3ab"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <circle cx="460" cy="150" r="65" fill="#ffffff" opacity="0.3"/>
+  <circle cx="145" cy="570" r="70" fill="#ffffff" opacity="0.2"/>
+  <path d="M268 240 h64 l12 28 42 330 h-172 l42 -330 12 -28 z" fill="#b46a4a"/>
+  <path d="M256 270 l88 0" stroke="#96543a" stroke-width="3"/>
+  <text x="300" y="690" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#8a6250" text-anchor="middle">Vestido Midi Aurora</text>
+</svg>

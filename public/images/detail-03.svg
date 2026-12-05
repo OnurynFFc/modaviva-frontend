@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750" role="img" aria-label="Paleta da coleção">
+  <rect width="600" height="750" fill="#f4f0e8"/>
+  <circle cx="210" cy="330" r="55" fill="#3d3d3d"/>
+  <circle cx="310" cy="330" r="55" fill="#b46a4a"/>
+  <circle cx="410" cy="330" r="55" fill="#c8b48a"/>
+  <circle cx="260" cy="440" r="55" fill="#6f4f45"/>
+  <circle cx="360" cy="440" r="55" fill="#5b7a9d"/>
+  <text x="300" y="690" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#8a7a62" text-anchor="middle">Paleta da coleção</text>
+</svg>

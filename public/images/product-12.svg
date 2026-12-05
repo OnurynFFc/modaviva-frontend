@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750" role="img" aria-label="Chapéu de Palha Copa">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8f2e4"/>
+      <stop offset="100%" stop-color="#eadcb9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <circle cx="460" cy="155" r="60" fill="#ffffff" opacity="0.3"/>
+  <circle cx="145" cy="575" r="62" fill="#ffffff" opacity="0.2"/>
+  <ellipse cx="300" cy="455" rx="150" ry="18" fill="#d9b978"/>
+  <path d="M232 452 q68 -125 136 0 z" fill="#e3c98f"/>
+  <path d="M232 452 h136" stroke="#c2a464" stroke-width="5"/>
+  <text x="300" y="690" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#9a8355" text-anchor="middle">Chapéu de Palha Copa</text>
+</svg>

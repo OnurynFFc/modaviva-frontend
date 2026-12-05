@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750" role="img" aria-label="Calça Cargo Utility">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0eadd"/>
+      <stop offset="100%" stop-color="#d9cdaf"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <circle cx="465" cy="160" r="60" fill="#ffffff" opacity="0.25"/>
+  <circle cx="140" cy="580" r="65" fill="#ffffff" opacity="0.18"/>
+  <path d="M240 235 h120 v405 h-52 v-305 h-16 v305 h-52 z" fill="#8a7a5c"/>
+  <rect x="240" y="310" width="34" height="42" rx="4" fill="#6f6248"/>
+  <rect x="326" y="310" width="34" height="42" rx="4" fill="#6f6248"/>
+  <text x="300" y="690" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#756a50" text-anchor="middle">Calça Cargo Utility</text>
+</svg>

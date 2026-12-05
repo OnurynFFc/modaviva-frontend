@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750" role="img" aria-label="Acabamento em metal">
+  <rect width="600" height="750" fill="#eee9e0"/>
+  <path d="M180 200 h24 M180 250 h24 M180 300 h24 M180 350 h24 M396 200 h24 M396 250 h24 M396 300 h24 M396 350 h24" stroke="#cbb28d" stroke-width="5" stroke-linecap="round"/>
+  <rect x="255" y="250" width="90" height="120" rx="10" fill="#c9a24a"/>
+  <rect x="285" y="280" width="30" height="34" rx="5" fill="#e5c877"/>
+  <circle cx="300" cy="330" r="7" fill="#a07f35"/>
+  <text x="300" y="690" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#8a7a62" text-anchor="middle">Acabamento em metal</text>
+</svg>

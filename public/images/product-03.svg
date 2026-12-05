@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750" role="img" aria-label="Calça Alfaiataria Reta">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef0f4"/>
+      <stop offset="100%" stop-color="#d6dbe4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <circle cx="460" cy="170" r="65" fill="#ffffff" opacity="0.3"/>
+  <circle cx="150" cy="600" r="55" fill="#ffffff" opacity="0.22"/>
+  <path d="M245 240 h110 v400 h-50 v-300 h-10 v300 h-50 z" fill="#2f3542"/>
+  <rect x="262" y="248" width="76" height="5" rx="2.5" fill="#c9a24a"/>
+  <text x="300" y="690" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#5d6472" text-anchor="middle">Calça Alfaiataria Reta</text>
+</svg>

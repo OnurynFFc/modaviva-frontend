@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750" role="img" aria-label="Camiseta Essencial Slim">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2ede6"/>
+      <stop offset="100%" stop-color="#ddd2c2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg)"/>
+  <circle cx="470" cy="150" r="60" fill="#ffffff" opacity="0.25"/>
+  <circle cx="130" cy="560" r="80" fill="#ffffff" opacity="0.18"/>
+  <path d="M250 250 h100 l70 45 -35 78 h-25 v215 h-130 v-215 h-25 l-35 -78 z" fill="#3d3d3d"/>
+  <text x="300" y="690" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#8a7a62" text-anchor="middle">Camiseta Essencial Slim</text>
+</svg>
